@@ -71,6 +71,11 @@
               "buildTarget": "sparkd:build:development"
             }
           },
+          "options": {
+            "allowedHosts": [
+              "senyazak.ru"
+            ]
+          },
           "defaultConfiguration": "development"
         },
         "test": {

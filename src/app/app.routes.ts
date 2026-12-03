@@ -22,9 +22,9 @@ export const routes: Routes = [
         title: 'GIT code spec',
     },
     {
-        path: "ofhome",
+        path: "",
         component: HomeOfficial,
-        title: 'GIT code spec',
+        title: 'Real Home',
     },
     {
         path: "blog",
