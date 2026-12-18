@@ -44,6 +44,18 @@
 
 .bio__title {
     text-align: center;
-    font-width: 64px;
+    font-width: 96px;
     font-family: 'Foldit';
+    animation: float 2s ease-in-out infinite alternate;
+}
+
+
+@keyframes float {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(5px);
+    }
 }
