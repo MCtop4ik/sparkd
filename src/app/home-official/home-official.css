@@ -1,7 +1,49 @@
+@font-face {
+    font-family: 'Foldit';
+    src: url('/fonts/foldit/Foldit-Medium.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'BZKS';
+    src: url('/fonts/bpmf-zihi-kai-std/BpmfZihiKaiStd-Regular.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Neuton';
+    src: url('/fonts/neuton/Neuton-Reqular.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'GoogleSans';
+    src: url('/fonts/google-sans/GoogleSansFlex_24pt-Regular.ttf') format('truetype');
+}
+
+
+@font-face {
+    font-family: 'Cormorant';
+    src: url('/fonts/cormorant/Cormorant-Regular.ttf') format('truetype');
+}
+
+
 .wrapper {
     background-color: white;
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+    padding: 0 16px;
+    box-sizing: border-box;
+}
+
+.bio {
+    font-family: 'BZKS';
+}
+
+.contacts {
+    font-family: 'BZKS';
 }
 
 .bio__title {
-    font-width: 32px;
+    text-align: center;
+    font-width: 64px;
+    font-family: 'Foldit';
 }

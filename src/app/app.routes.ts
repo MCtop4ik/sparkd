@@ -24,7 +24,7 @@ export const routes: Routes = [
     {
         path: "",
         component: HomeOfficial,
-        title: 'Real Home',
+        title: 'Arseniy Zakharov',
     },
     {
         path: "blog",
