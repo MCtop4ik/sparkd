@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'Foldit';
+    src: url('/fonts/foldit/Foldit-Medium.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'GoogleSans';
+    src: url('/fonts/google-sans/GoogleSansFlex_24pt-Regular.ttf') format('truetype');
+}

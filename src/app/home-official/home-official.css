@@ -1,9 +1,4 @@
 @font-face {
-    font-family: 'Foldit';
-    src: url('/fonts/foldit/Foldit-Medium.ttf') format('truetype');
-}
-
-@font-face {
     font-family: 'BZKS';
     src: url('/fonts/bpmf-zihi-kai-std/BpmfZihiKaiStd-Regular.ttf') format('truetype');
 }
@@ -14,24 +9,8 @@
 }
 
 @font-face {
-    font-family: 'GoogleSans';
-    src: url('/fonts/google-sans/GoogleSansFlex_24pt-Regular.ttf') format('truetype');
-}
-
-
-@font-face {
     font-family: 'Cormorant';
     src: url('/fonts/cormorant/Cormorant-Regular.ttf') format('truetype');
-}
-
-
-.wrapper {
-    background-color: white;
-    width: 100%;
-    max-width: 300px;
-    margin: 0 auto;
-    padding: 0 16px;
-    box-sizing: border-box;
 }
 
 .bio {
@@ -42,13 +21,58 @@
     font-family: 'BZKS';
 }
 
-.bio__title {
-    text-align: center;
-    font-width: 96px;
-    font-family: 'Foldit';
-    animation: float 2s ease-in-out infinite alternate;
+header {
+    display: flex;
+    flex-direction: column;
 }
 
+.title {
+    font-size: 42px;
+    font-family: 'Foldit';
+    text-align: center;
+    margin: 0;
+    animation: float 3s ease-in-out infinite alternate;
+}
+
+.navigation {
+    font-family: 'GoogleSans';
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    box-sizing: border-box;
+    padding-top: 7px;
+    margin: 0;
+}
+
+.navigation__item {
+    text-decoration: underline;
+    color: lightgray;
+    transition: color 0.2s ease;
+}
+
+.navigation__item:hover {
+    color: darkgray;
+}
+
+.navigation__item_selected {
+    text-decoration: underline;
+    color: dimgray;
+    transition: color 0.2s ease;
+}
+
+.navigation__item_selected:hover {
+    color: #4f4f4f;
+}
+
+.layout {
+    background-color: white;
+    width: 100%;
+    max-width: 400px;
+    padding: 10px 16px;
+    margin: auto;
+    box-sizing: border-box;
+}
 
 @keyframes float {
     from {
@@ -56,6 +80,6 @@
     }
 
     to {
-        transform: translateY(5px);
+        transform: translateY(4px);
     }
 }

@@ -1,0 +1,61 @@
+.title {
+    font-size: 42px;
+    font-family: 'Foldit';
+    text-align: center;
+    margin: 0;
+    animation: float 3s ease-in-out infinite alternate;
+}
+
+.title__common {
+    opacity: 20%;
+}
+
+.navigation {
+    font-family: 'GoogleSans';
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    box-sizing: border-box;
+    padding-top: 7px;
+    margin: 0;
+}
+
+.navigation__item {
+    text-decoration: underline;
+    color: lightgray;
+    transition: color 0.2s ease;
+}
+
+.navigation__item:hover {
+    color: darkgray;
+}
+
+.navigation__item_selected {
+    text-decoration: underline;
+    color: dimgray;
+    transition: color 0.2s ease;
+}
+
+.navigation__item_selected:hover {
+    color: #4f4f4f;
+}
+
+@keyframes float {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(4px);
+    }
+}
+
+.layout {
+    background-color: white;
+    width: 100%;
+    max-width: 500px;
+    padding: 10px 16px;
+    margin: auto;
+    box-sizing: border-box;
+}
